@@ -1,0 +1,903 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T05:22:07.001555+00:00",
+  "title": "Design System: Hop Nhat",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Terracotta",
+        "canonical": "#B84630",
+        "tonalRamp": [
+          "oklch(15% 0.0457 32.87)",
+          "oklch(27% 0.0914 32.87)",
+          "oklch(39% 0.1295 32.87)",
+          "oklch(51% 0.1523 32.87)",
+          "oklch(63% 0.1523 32.87)",
+          "oklch(75% 0.1295 32.87)",
+          "oklch(87% 0.0762 32.87)",
+          "oklch(95% 0.0305 32.87)"
+        ]
+      },
+      "on-primary": {
+        "role": "primary",
+        "displayName": "White on accent",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.0000 89.88)",
+          "oklch(27% 0.0000 89.88)",
+          "oklch(39% 0.0000 89.88)",
+          "oklch(51% 0.0000 89.88)",
+          "oklch(63% 0.0000 89.88)",
+          "oklch(75% 0.0000 89.88)",
+          "oklch(87% 0.0000 89.88)",
+          "oklch(95% 0.0000 89.88)"
+        ]
+      },
+      "primary-container": {
+        "role": "primary",
+        "displayName": "Primary Container",
+        "canonical": "#F4DFD6",
+        "tonalRamp": [
+          "oklch(15% 0.0079 44.71)",
+          "oklch(27% 0.0157 44.71)",
+          "oklch(39% 0.0223 44.71)",
+          "oklch(51% 0.0262 44.71)",
+          "oklch(63% 0.0262 44.71)",
+          "oklch(75% 0.0223 44.71)",
+          "oklch(87% 0.0131 44.71)",
+          "oklch(95% 0.0052 44.71)"
+        ]
+      },
+      "on-primary-container": {
+        "role": "primary",
+        "displayName": "On Primary Container",
+        "canonical": "#682A1B",
+        "tonalRamp": [
+          "oklch(15% 0.0279 34.86)",
+          "oklch(27% 0.0558 34.86)",
+          "oklch(39% 0.0791 34.86)",
+          "oklch(51% 0.0931 34.86)",
+          "oklch(63% 0.0931 34.86)",
+          "oklch(75% 0.0791 34.86)",
+          "oklch(87% 0.0465 34.86)",
+          "oklch(95% 0.0186 34.86)"
+        ]
+      },
+      "secondary": {
+        "role": "secondary",
+        "displayName": "Secondary",
+        "canonical": "#202B2C",
+        "tonalRamp": [
+          "oklch(15% 0.0046 203.19)",
+          "oklch(27% 0.0092 203.19)",
+          "oklch(39% 0.0130 203.19)",
+          "oklch(51% 0.0153 203.19)",
+          "oklch(63% 0.0153 203.19)",
+          "oklch(75% 0.0130 203.19)",
+          "oklch(87% 0.0076 203.19)",
+          "oklch(95% 0.0031 203.19)"
+        ]
+      },
+      "on-secondary": {
+        "role": "secondary",
+        "displayName": "On Secondary",
+        "canonical": "#FFFDF8",
+        "tonalRamp": [
+          "oklch(15% 0.0021 88.64)",
+          "oklch(27% 0.0042 88.64)",
+          "oklch(39% 0.0059 88.64)",
+          "oklch(51% 0.0069 88.64)",
+          "oklch(63% 0.0069 88.64)",
+          "oklch(75% 0.0059 88.64)",
+          "oklch(87% 0.0035 88.64)",
+          "oklch(95% 0.0014 88.64)"
+        ]
+      },
+      "secondary-container": {
+        "role": "secondary",
+        "displayName": "Secondary Container",
+        "canonical": "#E4E8DD",
+        "tonalRamp": [
+          "oklch(15% 0.0046 123.05)",
+          "oklch(27% 0.0092 123.05)",
+          "oklch(39% 0.0130 123.05)",
+          "oklch(51% 0.0153 123.05)",
+          "oklch(63% 0.0153 123.05)",
+          "oklch(75% 0.0130 123.05)",
+          "oklch(87% 0.0076 123.05)",
+          "oklch(95% 0.0031 123.05)"
+        ]
+      },
+      "on-secondary-container": {
+        "role": "secondary",
+        "displayName": "On Secondary Container",
+        "canonical": "#26342B",
+        "tonalRamp": [
+          "oklch(15% 0.0074 156.46)",
+          "oklch(27% 0.0148 156.46)",
+          "oklch(39% 0.0210 156.46)",
+          "oklch(51% 0.0247 156.46)",
+          "oklch(63% 0.0247 156.46)",
+          "oklch(75% 0.0210 156.46)",
+          "oklch(87% 0.0123 156.46)",
+          "oklch(95% 0.0049 156.46)"
+        ]
+      },
+      "tertiary": {
+        "role": "tertiary",
+        "displayName": "Tertiary",
+        "canonical": "#54624D",
+        "tonalRamp": [
+          "oklch(15% 0.0111 135.24)",
+          "oklch(27% 0.0223 135.24)",
+          "oklch(39% 0.0316 135.24)",
+          "oklch(51% 0.0371 135.24)",
+          "oklch(63% 0.0371 135.24)",
+          "oklch(75% 0.0316 135.24)",
+          "oklch(87% 0.0186 135.24)",
+          "oklch(95% 0.0074 135.24)"
+        ]
+      },
+      "background": {
+        "role": "neutral",
+        "displayName": "Warm cream",
+        "canonical": "#F5F1E8",
+        "tonalRamp": [
+          "oklch(15% 0.0038 86.83)",
+          "oklch(27% 0.0076 86.83)",
+          "oklch(39% 0.0108 86.83)",
+          "oklch(51% 0.0127 86.83)",
+          "oklch(63% 0.0127 86.83)",
+          "oklch(75% 0.0108 86.83)",
+          "oklch(87% 0.0063 86.83)",
+          "oklch(95% 0.0025 86.83)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Near-white cream",
+        "canonical": "#FFFDF8",
+        "tonalRamp": [
+          "oklch(15% 0.0021 88.64)",
+          "oklch(27% 0.0042 88.64)",
+          "oklch(39% 0.0059 88.64)",
+          "oklch(51% 0.0069 88.64)",
+          "oklch(63% 0.0069 88.64)",
+          "oklch(75% 0.0059 88.64)",
+          "oklch(87% 0.0035 88.64)",
+          "oklch(95% 0.0014 88.64)"
+        ]
+      },
+      "surface-container": {
+        "role": "neutral",
+        "displayName": "Surface Container",
+        "canonical": "#EBE6DC",
+        "tonalRamp": [
+          "oklch(15% 0.0043 84.58)",
+          "oklch(27% 0.0087 84.58)",
+          "oklch(39% 0.0123 84.58)",
+          "oklch(51% 0.0144 84.58)",
+          "oklch(63% 0.0144 84.58)",
+          "oklch(75% 0.0123 84.58)",
+          "oklch(87% 0.0072 84.58)",
+          "oklch(95% 0.0029 84.58)"
+        ]
+      },
+      "surface-container-high": {
+        "role": "neutral",
+        "displayName": "Surface Container High",
+        "canonical": "#E7E2D8",
+        "tonalRamp": [
+          "oklch(15% 0.0043 84.58)",
+          "oklch(27% 0.0087 84.58)",
+          "oklch(39% 0.0123 84.58)",
+          "oklch(51% 0.0145 84.58)",
+          "oklch(63% 0.0145 84.58)",
+          "oklch(75% 0.0123 84.58)",
+          "oklch(87% 0.0072 84.58)",
+          "oklch(95% 0.0029 84.58)"
+        ]
+      },
+      "surface-container-highest": {
+        "role": "neutral",
+        "displayName": "Surface Container Highest",
+        "canonical": "#E1DCD1",
+        "tonalRamp": [
+          "oklch(15% 0.0047 86.43)",
+          "oklch(27% 0.0095 86.43)",
+          "oklch(39% 0.0134 86.43)",
+          "oklch(51% 0.0158 86.43)",
+          "oklch(63% 0.0158 86.43)",
+          "oklch(75% 0.0134 86.43)",
+          "oklch(87% 0.0079 86.43)",
+          "oklch(95% 0.0032 86.43)"
+        ]
+      },
+      "on-surface": {
+        "role": "neutral",
+        "displayName": "Blue ink",
+        "canonical": "#202B2C",
+        "tonalRamp": [
+          "oklch(15% 0.0046 203.19)",
+          "oklch(27% 0.0092 203.19)",
+          "oklch(39% 0.0130 203.19)",
+          "oklch(51% 0.0153 203.19)",
+          "oklch(63% 0.0153 203.19)",
+          "oklch(75% 0.0130 203.19)",
+          "oklch(87% 0.0076 203.19)",
+          "oklch(95% 0.0031 203.19)"
+        ]
+      },
+      "on-surface-variant": {
+        "role": "neutral",
+        "displayName": "Supporting sage gray",
+        "canonical": "#59635E",
+        "tonalRamp": [
+          "oklch(15% 0.0044 164.33)",
+          "oklch(27% 0.0088 164.33)",
+          "oklch(39% 0.0125 164.33)",
+          "oklch(51% 0.0147 164.33)",
+          "oklch(63% 0.0147 164.33)",
+          "oklch(75% 0.0125 164.33)",
+          "oklch(87% 0.0073 164.33)",
+          "oklch(95% 0.0029 164.33)"
+        ]
+      },
+      "outline": {
+        "role": "neutral",
+        "displayName": "Outline",
+        "canonical": "#7A8279",
+        "tonalRamp": [
+          "oklch(15% 0.0049 142.18)",
+          "oklch(27% 0.0099 142.18)",
+          "oklch(39% 0.0140 142.18)",
+          "oklch(51% 0.0164 142.18)",
+          "oklch(63% 0.0164 142.18)",
+          "oklch(75% 0.0140 142.18)",
+          "oklch(87% 0.0082 142.18)",
+          "oklch(95% 0.0033 142.18)"
+        ]
+      },
+      "outline-variant": {
+        "role": "neutral",
+        "displayName": "Outline Variant",
+        "canonical": "#D8D6CB",
+        "tonalRamp": [
+          "oklch(15% 0.0045 98.31)",
+          "oklch(27% 0.0090 98.31)",
+          "oklch(39% 0.0128 98.31)",
+          "oklch(51% 0.0150 98.31)",
+          "oklch(63% 0.0150 98.31)",
+          "oklch(75% 0.0128 98.31)",
+          "oklch(87% 0.0075 98.31)",
+          "oklch(95% 0.0030 98.31)"
+        ]
+      },
+      "inverse-surface": {
+        "role": "neutral",
+        "displayName": "Inverse Surface",
+        "canonical": "#202B2C",
+        "tonalRamp": [
+          "oklch(15% 0.0046 203.19)",
+          "oklch(27% 0.0092 203.19)",
+          "oklch(39% 0.0130 203.19)",
+          "oklch(51% 0.0153 203.19)",
+          "oklch(63% 0.0153 203.19)",
+          "oklch(75% 0.0130 203.19)",
+          "oklch(87% 0.0076 203.19)",
+          "oklch(95% 0.0031 203.19)"
+        ]
+      },
+      "inverse-on-surface": {
+        "role": "neutral",
+        "displayName": "Inverse On Surface",
+        "canonical": "#FFFDF8",
+        "tonalRamp": [
+          "oklch(15% 0.0021 88.64)",
+          "oklch(27% 0.0042 88.64)",
+          "oklch(39% 0.0059 88.64)",
+          "oklch(51% 0.0069 88.64)",
+          "oklch(63% 0.0069 88.64)",
+          "oklch(75% 0.0059 88.64)",
+          "oklch(87% 0.0035 88.64)",
+          "oklch(95% 0.0014 88.64)"
+        ]
+      },
+      "dark-primary": {
+        "role": "primary",
+        "displayName": "Soft peach",
+        "canonical": "#ECA88F",
+        "tonalRamp": [
+          "oklch(15% 0.0264 41.03)",
+          "oklch(27% 0.0528 41.03)",
+          "oklch(39% 0.0749 41.03)",
+          "oklch(51% 0.0881 41.03)",
+          "oklch(63% 0.0881 41.03)",
+          "oklch(75% 0.0749 41.03)",
+          "oklch(87% 0.0440 41.03)",
+          "oklch(95% 0.0176 41.03)"
+        ]
+      },
+      "dark-on-primary": {
+        "role": "primary",
+        "displayName": "Dark On Primary",
+        "canonical": "#242B29",
+        "tonalRamp": [
+          "oklch(15% 0.0031 176.44)",
+          "oklch(27% 0.0063 176.44)",
+          "oklch(39% 0.0089 176.44)",
+          "oklch(51% 0.0105 176.44)",
+          "oklch(63% 0.0105 176.44)",
+          "oklch(75% 0.0089 176.44)",
+          "oklch(87% 0.0052 176.44)",
+          "oklch(95% 0.0021 176.44)"
+        ]
+      },
+      "dark-primary-container": {
+        "role": "primary",
+        "displayName": "Dark Primary Container",
+        "canonical": "#583B32",
+        "tonalRamp": [
+          "oklch(15% 0.0132 37.97)",
+          "oklch(27% 0.0265 37.97)",
+          "oklch(39% 0.0375 37.97)",
+          "oklch(51% 0.0441 37.97)",
+          "oklch(63% 0.0441 37.97)",
+          "oklch(75% 0.0375 37.97)",
+          "oklch(87% 0.0221 37.97)",
+          "oklch(95% 0.0088 37.97)"
+        ]
+      },
+      "dark-on-primary-container": {
+        "role": "primary",
+        "displayName": "Dark On Primary Container",
+        "canonical": "#FFDAD0",
+        "tonalRamp": [
+          "oklch(15% 0.0131 35.56)",
+          "oklch(27% 0.0262 35.56)",
+          "oklch(39% 0.0371 35.56)",
+          "oklch(51% 0.0437 35.56)",
+          "oklch(63% 0.0437 35.56)",
+          "oklch(75% 0.0371 35.56)",
+          "oklch(87% 0.0218 35.56)",
+          "oklch(95% 0.0087 35.56)"
+        ]
+      },
+      "dark-secondary": {
+        "role": "secondary",
+        "displayName": "Dark Secondary",
+        "canonical": "#D8DED6",
+        "tonalRamp": [
+          "oklch(15% 0.0038 137.79)",
+          "oklch(27% 0.0075 137.79)",
+          "oklch(39% 0.0107 137.79)",
+          "oklch(51% 0.0126 137.79)",
+          "oklch(63% 0.0126 137.79)",
+          "oklch(75% 0.0107 137.79)",
+          "oklch(87% 0.0063 137.79)",
+          "oklch(95% 0.0025 137.79)"
+        ]
+      },
+      "dark-on-secondary": {
+        "role": "secondary",
+        "displayName": "Dark On Secondary",
+        "canonical": "#202B2C",
+        "tonalRamp": [
+          "oklch(15% 0.0046 203.19)",
+          "oklch(27% 0.0092 203.19)",
+          "oklch(39% 0.0130 203.19)",
+          "oklch(51% 0.0153 203.19)",
+          "oklch(63% 0.0153 203.19)",
+          "oklch(75% 0.0130 203.19)",
+          "oklch(87% 0.0076 203.19)",
+          "oklch(95% 0.0031 203.19)"
+        ]
+      },
+      "dark-secondary-container": {
+        "role": "secondary",
+        "displayName": "Dark Secondary Container",
+        "canonical": "#344344",
+        "tonalRamp": [
+          "oklch(15% 0.0058 201.38)",
+          "oklch(27% 0.0116 201.38)",
+          "oklch(39% 0.0165 201.38)",
+          "oklch(51% 0.0194 201.38)",
+          "oklch(63% 0.0194 201.38)",
+          "oklch(75% 0.0165 201.38)",
+          "oklch(87% 0.0097 201.38)",
+          "oklch(95% 0.0039 201.38)"
+        ]
+      },
+      "dark-on-secondary-container": {
+        "role": "secondary",
+        "displayName": "Dark On Secondary Container",
+        "canonical": "#E8EDE5",
+        "tonalRamp": [
+          "oklch(15% 0.0036 133.38)",
+          "oklch(27% 0.0071 133.38)",
+          "oklch(39% 0.0101 133.38)",
+          "oklch(51% 0.0119 133.38)",
+          "oklch(63% 0.0119 133.38)",
+          "oklch(75% 0.0101 133.38)",
+          "oklch(87% 0.0059 133.38)",
+          "oklch(95% 0.0024 133.38)"
+        ]
+      },
+      "dark-tertiary": {
+        "role": "tertiary",
+        "displayName": "Dark Tertiary",
+        "canonical": "#C4CDB1",
+        "tonalRamp": [
+          "oklch(15% 0.0118 121.75)",
+          "oklch(27% 0.0236 121.75)",
+          "oklch(39% 0.0334 121.75)",
+          "oklch(51% 0.0393 121.75)",
+          "oklch(63% 0.0393 121.75)",
+          "oklch(75% 0.0334 121.75)",
+          "oklch(87% 0.0196 121.75)",
+          "oklch(95% 0.0079 121.75)"
+        ]
+      },
+      "dark-on-tertiary": {
+        "role": "tertiary",
+        "displayName": "Dark On Tertiary",
+        "canonical": "#273022",
+        "tonalRamp": [
+          "oklch(15% 0.0083 134.55)",
+          "oklch(27% 0.0166 134.55)",
+          "oklch(39% 0.0234 134.55)",
+          "oklch(51% 0.0276 134.55)",
+          "oklch(63% 0.0276 134.55)",
+          "oklch(75% 0.0234 134.55)",
+          "oklch(87% 0.0138 134.55)",
+          "oklch(95% 0.0055 134.55)"
+        ]
+      },
+      "dark-background": {
+        "role": "neutral",
+        "displayName": "Than xanh",
+        "canonical": "#161C1D",
+        "tonalRamp": [
+          "oklch(15% 0.0027 208.75)",
+          "oklch(27% 0.0055 208.75)",
+          "oklch(39% 0.0078 208.75)",
+          "oklch(51% 0.0091 208.75)",
+          "oklch(63% 0.0091 208.75)",
+          "oklch(75% 0.0078 208.75)",
+          "oklch(87% 0.0046 208.75)",
+          "oklch(95% 0.0018 208.75)"
+        ]
+      },
+      "dark-surface": {
+        "role": "neutral",
+        "displayName": "Dark ink",
+        "canonical": "#20292A",
+        "tonalRamp": [
+          "oklch(15% 0.0038 204.72)",
+          "oklch(27% 0.0076 204.72)",
+          "oklch(39% 0.0108 204.72)",
+          "oklch(51% 0.0127 204.72)",
+          "oklch(63% 0.0127 204.72)",
+          "oklch(75% 0.0108 204.72)",
+          "oklch(87% 0.0064 204.72)",
+          "oklch(95% 0.0025 204.72)"
+        ]
+      },
+      "dark-surface-container": {
+        "role": "neutral",
+        "displayName": "Dark Surface Container",
+        "canonical": "#2B3536",
+        "tonalRamp": [
+          "oklch(15% 0.0041 203.92)",
+          "oklch(27% 0.0082 203.92)",
+          "oklch(39% 0.0116 203.92)",
+          "oklch(51% 0.0136 203.92)",
+          "oklch(63% 0.0136 203.92)",
+          "oklch(75% 0.0116 203.92)",
+          "oklch(87% 0.0068 203.92)",
+          "oklch(95% 0.0027 203.92)"
+        ]
+      },
+      "dark-surface-container-high": {
+        "role": "neutral",
+        "displayName": "Dark Surface Container High",
+        "canonical": "#303A3B",
+        "tonalRamp": [
+          "oklch(15% 0.0040 203.94)",
+          "oklch(27% 0.0081 203.94)",
+          "oklch(39% 0.0115 203.94)",
+          "oklch(51% 0.0135 203.94)",
+          "oklch(63% 0.0135 203.94)",
+          "oklch(75% 0.0115 203.94)",
+          "oklch(87% 0.0067 203.94)",
+          "oklch(95% 0.0027 203.94)"
+        ]
+      },
+      "dark-surface-container-highest": {
+        "role": "neutral",
+        "displayName": "Dark Surface Container Highest",
+        "canonical": "#354042",
+        "tonalRamp": [
+          "oklch(15% 0.0045 209.82)",
+          "oklch(27% 0.0089 209.82)",
+          "oklch(39% 0.0126 209.82)",
+          "oklch(51% 0.0149 209.82)",
+          "oklch(63% 0.0149 209.82)",
+          "oklch(75% 0.0126 209.82)",
+          "oklch(87% 0.0074 209.82)",
+          "oklch(95% 0.0030 209.82)"
+        ]
+      },
+      "dark-on-surface": {
+        "role": "neutral",
+        "displayName": "Light ivory",
+        "canonical": "#EEECE3",
+        "tonalRamp": [
+          "oklch(15% 0.0037 96.43)",
+          "oklch(27% 0.0073 96.43)",
+          "oklch(39% 0.0103 96.43)",
+          "oklch(51% 0.0122 96.43)",
+          "oklch(63% 0.0122 96.43)",
+          "oklch(75% 0.0103 96.43)",
+          "oklch(87% 0.0061 96.43)",
+          "oklch(95% 0.0024 96.43)"
+        ]
+      },
+      "dark-on-surface-variant": {
+        "role": "neutral",
+        "displayName": "Light sage gray",
+        "canonical": "#BAC3BC",
+        "tonalRamp": [
+          "oklch(15% 0.0042 152.55)",
+          "oklch(27% 0.0083 152.55)",
+          "oklch(39% 0.0118 152.55)",
+          "oklch(51% 0.0139 152.55)",
+          "oklch(63% 0.0139 152.55)",
+          "oklch(75% 0.0118 152.55)",
+          "oklch(87% 0.0069 152.55)",
+          "oklch(95% 0.0028 152.55)"
+        ]
+      },
+      "dark-outline": {
+        "role": "neutral",
+        "displayName": "Dark Outline",
+        "canonical": "#8A948E",
+        "tonalRamp": [
+          "oklch(15% 0.0043 159.72)",
+          "oklch(27% 0.0087 159.72)",
+          "oklch(39% 0.0123 159.72)",
+          "oklch(51% 0.0145 159.72)",
+          "oklch(63% 0.0145 159.72)",
+          "oklch(75% 0.0123 159.72)",
+          "oklch(87% 0.0072 159.72)",
+          "oklch(95% 0.0029 159.72)"
+        ]
+      },
+      "dark-outline-variant": {
+        "role": "neutral",
+        "displayName": "Dark Outline Variant",
+        "canonical": "#46514D",
+        "tonalRamp": [
+          "oklch(15% 0.0046 171.66)",
+          "oklch(27% 0.0093 171.66)",
+          "oklch(39% 0.0131 171.66)",
+          "oklch(51% 0.0155 171.66)",
+          "oklch(63% 0.0155 171.66)",
+          "oklch(75% 0.0131 171.66)",
+          "oklch(87% 0.0077 171.66)",
+          "oklch(95% 0.0031 171.66)"
+        ]
+      },
+      "dark-inverse-surface": {
+        "role": "neutral",
+        "displayName": "Dark Inverse Surface",
+        "canonical": "#D8DED6",
+        "tonalRamp": [
+          "oklch(15% 0.0038 137.79)",
+          "oklch(27% 0.0075 137.79)",
+          "oklch(39% 0.0107 137.79)",
+          "oklch(51% 0.0126 137.79)",
+          "oklch(63% 0.0126 137.79)",
+          "oklch(75% 0.0107 137.79)",
+          "oklch(87% 0.0063 137.79)",
+          "oklch(95% 0.0025 137.79)"
+        ]
+      },
+      "dark-inverse-on-surface": {
+        "role": "neutral",
+        "displayName": "Dark Inverse On Surface",
+        "canonical": "#202B2C",
+        "tonalRamp": [
+          "oklch(15% 0.0046 203.19)",
+          "oklch(27% 0.0092 203.19)",
+          "oklch(39% 0.0130 203.19)",
+          "oklch(51% 0.0153 203.19)",
+          "oklch(63% 0.0153 203.19)",
+          "oklch(75% 0.0130 203.19)",
+          "oklch(87% 0.0076 203.19)",
+          "oklch(95% 0.0031 203.19)"
+        ]
+      },
+      "telegram": {
+        "role": "secondary",
+        "displayName": "Telegram",
+        "canonical": "#1A78AB",
+        "tonalRamp": [
+          "oklch(15% 0.0342 239.02)",
+          "oklch(27% 0.0684 239.02)",
+          "oklch(39% 0.0969 239.02)",
+          "oklch(51% 0.1140 239.02)",
+          "oklch(63% 0.1140 239.02)",
+          "oklch(75% 0.0969 239.02)",
+          "oklch(87% 0.0570 239.02)",
+          "oklch(95% 0.0228 239.02)"
+        ]
+      },
+      "zalo": {
+        "role": "secondary",
+        "displayName": "Zalo",
+        "canonical": "#0B5BD3",
+        "tonalRamp": [
+          "oklch(15% 0.0595 260.06)",
+          "oklch(27% 0.1189 260.06)",
+          "oklch(39% 0.1685 260.06)",
+          "oklch(51% 0.1982 260.06)",
+          "oklch(63% 0.1982 260.06)",
+          "oklch(75% 0.1685 260.06)",
+          "oklch(87% 0.0991 260.06)",
+          "oklch(95% 0.0396 260.06)"
+        ]
+      },
+      "whatsapp": {
+        "role": "secondary",
+        "displayName": "Whatsapp",
+        "canonical": "#0F7A41",
+        "tonalRamp": [
+          "oklch(15% 0.0379 152.92)",
+          "oklch(27% 0.0759 152.92)",
+          "oklch(39% 0.1075 152.92)",
+          "oklch(51% 0.1265 152.92)",
+          "oklch(63% 0.1265 152.92)",
+          "oklch(75% 0.1075 152.92)",
+          "oklch(87% 0.0632 152.92)",
+          "oklch(95% 0.0253 152.92)"
+        ]
+      },
+      "messenger": {
+        "role": "secondary",
+        "displayName": "Messenger",
+        "canonical": "#7A3FE0",
+        "tonalRamp": [
+          "oklch(15% 0.0683 294.00)",
+          "oklch(27% 0.1366 294.00)",
+          "oklch(39% 0.1935 294.00)",
+          "oklch(51% 0.2277 294.00)",
+          "oklch(63% 0.2277 294.00)",
+          "oklch(75% 0.1935 294.00)",
+          "oklch(87% 0.1138 294.00)",
+          "oklch(95% 0.0455 294.00)"
+        ]
+      },
+      "email": {
+        "role": "secondary",
+        "displayName": "Email",
+        "canonical": "#B1500A",
+        "tonalRamp": [
+          "oklch(15% 0.0434 48.03)",
+          "oklch(27% 0.0868 48.03)",
+          "oklch(39% 0.1229 48.03)",
+          "oklch(51% 0.1446 48.03)",
+          "oklch(63% 0.1446 48.03)",
+          "oklch(75% 0.1229 48.03)",
+          "oklch(87% 0.0723 48.03)",
+          "oklch(95% 0.0289 48.03)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline-large": {
+        "displayName": "Headline Large",
+        "purpose": "Compose headline-large; CSS px represents nominal sp without disabling Android font scaling."
+      },
+      "headline-medium": {
+        "displayName": "Headline Medium",
+        "purpose": "Compose headline-medium; CSS px represents nominal sp without disabling Android font scaling."
+      },
+      "title-large": {
+        "displayName": "Title Large",
+        "purpose": "Compose title-large; CSS px represents nominal sp without disabling Android font scaling."
+      },
+      "title-medium": {
+        "displayName": "Title Medium",
+        "purpose": "Compose title-medium; CSS px represents nominal sp without disabling Android font scaling."
+      },
+      "title-small": {
+        "displayName": "Title Small",
+        "purpose": "Compose title-small; CSS px represents nominal sp without disabling Android font scaling."
+      },
+      "body-large": {
+        "displayName": "Body Large",
+        "purpose": "Compose body-large; CSS px represents nominal sp without disabling Android font scaling."
+      },
+      "body-medium": {
+        "displayName": "Body Medium",
+        "purpose": "Compose body-medium; CSS px represents nominal sp without disabling Android font scaling."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Compose body-small; CSS px represents nominal sp without disabling Android font scaling."
+      },
+      "label-large": {
+        "displayName": "Label Large",
+        "purpose": "Compose label-large; CSS px represents nominal sp without disabling Android font scaling."
+      },
+      "label-medium": {
+        "displayName": "Label Medium",
+        "purpose": "Compose label-medium; CSS px represents nominal sp without disabling Android font scaling."
+      },
+      "label-small": {
+        "displayName": "Label Small",
+        "purpose": "Compose label-small; CSS px represents nominal sp without disabling Android font scaling."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "navigation-fade-out",
+        "value": "60ms",
+        "purpose": "Forward/back fade-through exit; post-change measurements remain separate."
+      },
+      {
+        "name": "navigation-fade-in",
+        "value": "120ms; delay 60ms",
+        "purpose": "Fade-through entry without slide."
+      },
+      {
+        "name": "inbox-mode-switch",
+        "value": "instant list replacement",
+        "purpose": "Immediate list replacement with native tab indicator."
+      },
+      {
+        "name": "group-expand-collapse",
+        "value": "180ms",
+        "purpose": "Group expand/shrink with a supporting 120ms fade."
+      },
+      {
+        "name": "system-duration-scale",
+        "value": "Compose system duration scale",
+        "purpose": "Follow system duration scaling; reduced-motion hardware acceptance is incomplete."
+      }
+    ],
+    "breakpoints": []
+  },
+  "components": [
+    {
+      "name": "Send button",
+      "kind": "button",
+      "description": "Illustrative Compose send control; CSS does not reproduce Android ripple.",
+      "html": "<button class=\"ds-send\" aria-label=\"Send\"><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M12 20V4m-7 7 7-7 7 7\"/></svg></button>",
+      "css": ".ds-send{font-family:\"Be Vietnam Pro\",sans-serif;display:inline-grid;place-items:center;width:48px;height:48px;border:0;border-radius:16px;background:#202B2C;color:#FFFDF8;cursor:pointer}.ds-send:hover{filter:brightness(.96)}.ds-send:focus-visible{outline:2px solid #B84630;outline-offset:3px;}.ds-send:active{opacity:.8}.ds-send:disabled{opacity:.38;cursor:default}",
+      "refersTo": "send-button"
+    },
+    {
+      "name": "Composer field",
+      "kind": "input",
+      "description": "Illustrative composer shell; Android owns TextField and IME metrics.",
+      "html": "<textarea class=\"ds-composer\" rows=\"1\" aria-label=\"Message\" placeholder=\"Message\"></textarea>",
+      "css": ".ds-composer{font-family:\"Be Vietnam Pro\",sans-serif;font-size:14px;line-height:20px;padding:16px;border:0;border-radius:16px;background:#F5F1E8;color:#202B2C;caret-color:#B84630;resize:vertical}.ds-composer::placeholder{color:#59635E}.ds-composer:hover{filter:brightness(.96)}.ds-composer:focus-visible{outline:2px solid #B84630;outline-offset:3px;}.ds-composer:active{opacity:.8}",
+      "refersTo": "composer-field"
+    },
+    {
+      "name": "Unread badge",
+      "kind": "custom",
+      "description": "Static metadata; no hover/focus behavior.",
+      "html": "<span class=\"ds-unread\" aria-label=\"12 unread\">12</span>",
+      "css": ".ds-unread{font-family:\"Be Vietnam Pro\",sans-serif;display:inline-block;padding:1px 6px;border-radius:6px;background:#202B2C;color:#FFFDF8;font-size:11px;line-height:16px;font-variant-numeric:tabular-nums}",
+      "refersTo": "unread-badge"
+    },
+    {
+      "name": "Platform group",
+      "kind": "card",
+      "description": "Platform header uses semantic primary-container colors throughout the app.",
+      "html": "<button class=\"ds-group\" aria-expanded=\"false\"><span class=\"ds-channel\">TG</span><span class=\"ds-group-copy\"><strong>Telegram</strong><small>6 chats · Sample data</small></span><span class=\"ds-count\">14</span><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"m9 6 6 6-6 6\"/></svg></button>",
+      "css": ".ds-group{font-family:\"Be Vietnam Pro\",sans-serif;display:flex;align-items:center;gap:10px;min-height:58px;width:320px;padding:9px 14px;border:0;border-radius:16px;background:#FFFDF8;color:#202B2C;text-align:left;cursor:pointer}.ds-channel{background:#F4DFD6;color:#682A1B;padding:6px;border-radius:8px;font-size:10px;font-weight:700;line-height:16px}.ds-group-copy{flex:1;display:grid}.ds-group-copy strong{font-size:14px;line-height:20px}.ds-group-copy small{font-size:11px;line-height:16px;color:#59635E}.ds-count{padding:1px 6px;border-radius:6px;background:#202B2C;color:#FFFDF8;font-size:11px;line-height:16px}.ds-group:hover{filter:brightness(.96)}.ds-group:focus-visible{outline:2px solid #B84630;outline-offset:3px;}.ds-group:active{opacity:.8}",
+      "refersTo": "platform-group"
+    },
+    {
+      "name": "Conversation row",
+      "kind": "custom",
+      "description": "Synthetic names/previews and aligned time/unread column; semantic avatar fill.",
+      "html": "<button class=\"ds-row\"><span class=\"ds-avatar\">AB</span><span class=\"ds-copy\"><strong>Sample chat</strong><small>Sample message preview</small></span><span class=\"ds-meta\"><time>09:12</time><span>1</span></span></button>",
+      "css": ".ds-row{font-family:\"Be Vietnam Pro\",sans-serif;display:flex;align-items:center;gap:12px;width:340px;padding:14px;border:0;background:#FFFDF8;color:#202B2C;text-align:left;cursor:pointer}.ds-avatar{display:grid;place-items:center;width:42px;height:42px;flex-shrink:0;border-radius:12px;background:#E4E8DD;font-size:13px;font-weight:700;line-height:18px}.ds-copy{display:grid;gap:5px;flex:1;min-width:0}.ds-copy strong{font-size:14px;line-height:20px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ds-copy small{font-size:12px;line-height:18px;color:#59635E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ds-meta{display:grid;gap:5px;justify-items:end;font-size:11px;line-height:16px;font-variant-numeric:tabular-nums;color:#59635E}.ds-meta span{padding:1px 6px;border-radius:6px;background:#202B2C;color:#FFFDF8}.ds-row:hover{filter:brightness(.96)}.ds-row:focus-visible{outline:2px solid #B84630;outline-offset:3px;}.ds-row:active{opacity:.8}",
+      "refersTo": "conversation-row"
+    },
+    {
+      "name": "Incoming bubble",
+      "kind": "card",
+      "description": "Static incoming bubble; Compose owns the 285dp maximum width.",
+      "html": "<div class=\"ds-incoming\">Sample message</div>",
+      "css": ".ds-incoming{font-family:\"Be Vietnam Pro\",sans-serif;display:inline-block;max-width:285px;padding:12px;border-radius:16px;background:#FFFDF8;color:#202B2C;font-size:14px;line-height:20px}",
+      "refersTo": "incoming-bubble"
+    },
+    {
+      "name": "Outgoing bubble",
+      "kind": "card",
+      "description": "Static outgoing bubble; HTML uses nominal CSS units.",
+      "html": "<div class=\"ds-outgoing\">Sample message</div>",
+      "css": ".ds-outgoing{font-family:\"Be Vietnam Pro\",sans-serif;display:inline-block;max-width:285px;padding:12px;border-radius:16px;background:#202B2C;color:#FFFDF8;font-size:14px;line-height:20px}",
+      "refersTo": "outgoing-bubble"
+    },
+    {
+      "name": "Bottom navigation",
+      "kind": "nav",
+      "description": "Four navigation destinations; native indicator/insets are illustrative only.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Workspace\"><button aria-current=\"page\">Inbox</button><button>Tasks</button><button>Search</button><button>Connections</button></nav>",
+      "css": ".ds-nav{font-family:\"Be Vietnam Pro\",sans-serif;display:flex;gap:8px;padding:12px;background:#FFFDF8}.ds-nav button{font:inherit;font-size:11px;line-height:16px;min-height:48px;border:0;border-radius:16px;background:transparent;color:#59635E;cursor:pointer}.ds-nav button[aria-current]{background:#202B2C;color:#FFFDF8}.ds-nav button:hover{filter:brightness(.96)}.ds-nav button:focus-visible{outline:2px solid #B84630;outline-offset:3px;}.ds-nav button:active{opacity:.8}",
+      "refersTo": "bottom-navigation"
+    },
+    {
+      "name": "Search filter chip",
+      "kind": "chip",
+      "description": "Illustrative Material FilterChip; native state layers remain library behavior.",
+      "html": "<button class=\"ds-chip\" aria-pressed=\"true\">All · 16</button>",
+      "css": ".ds-chip{font-family:\"Be Vietnam Pro\",sans-serif;font-size:13px;font-weight:700;line-height:18px;min-height:32px;padding:6px 12px;border:1px solid #D8D6CB;border-radius:8px;background:#FFFDF8;color:#59635E;cursor:pointer}.ds-chip[aria-pressed=\"true\"]{background:#E4E8DD;color:#26342B;border-color:transparent}.ds-chip:hover{filter:brightness(.96)}.ds-chip:focus-visible{outline:2px solid #B84630;outline-offset:3px;}.ds-chip:active{opacity:.8}"
+    },
+    {
+      "name": "Theme choice",
+      "kind": "custom",
+      "refersTo": "theme-choice",
+      "description": "Preset row with raw Bearded swatch. Selected Redmi captures exist locally; all 67 themes are not individually visually certified.",
+      "html": "<button class=\"ds-theme-choice\" role=\"radio\" aria-checked=\"true\"><span class=\"ds-theme-swatch\"><i></i><i></i></span><span class=\"ds-theme-copy\"><strong>Bearded Theme Arc</strong><small>Bearded · Dark</small></span><svg viewBox=\"0 0 24 24\" width=\"24\" height=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\" fill=\"currentColor\" stroke=\"none\"/></svg></button>",
+      "css": ".ds-theme-choice{font-family:\"Be Vietnam Pro\",sans-serif;display:flex;align-items:center;gap:12px;width:340px;padding:10px 4px;border:0;background:#FFFDF8;color:#202B2C;text-align:left;cursor:pointer}.ds-theme-swatch{display:flex;flex-direction:column;justify-content:space-evenly;width:48px;height:40px;box-sizing:border-box;padding:8px;border-radius:8px;background:#1C2433;flex-shrink:0}.ds-theme-swatch i{display:block;height:3px;width:100%;background:#D0D7E4}.ds-theme-swatch i+i{width:65%;background:#8196B5}.ds-theme-copy{display:grid;flex:1}.ds-theme-copy strong{font-size:13px;line-height:18px;font-weight:700}.ds-theme-copy small{font-size:11px;line-height:16px;color:#59635E}.ds-theme-choice svg{color:#B84630}.ds-theme-choice:hover{background:#EBE6DC}.ds-theme-choice:focus-visible{outline:2px solid #B84630;outline-offset:3px}.ds-theme-choice:active{opacity:.8}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Conversation Rhythm",
+    "overview": "Warm cream, deep ink, and terracotta support clear name/preview/time rhythm. Native Android navigation and feedback remain intact. Compose source and DESIGN.md override illustrative HTML. The 67 imported palettes are runtime overlays with preserved source attribution. CSS units in design tooling represent nominal dp/sp; system font scaling remains supported.",
+    "keyCharacteristics": [
+      "Be Vietnam Pro regular/bold with content-first hierarchy.",
+      "Readable surfaces over personal wallpapers.",
+      "Global semantic colors including icons and badges, with text channel labels.",
+      "Compact rows and aligned time/unread metadata.",
+      "Native Material feedback and short transitions."
+    ],
+    "rules": [
+      {
+        "name": "The Semantic Pair Rule",
+        "body": "Use semantic foreground/background pairs; inverse colors for unread/outgoing content.",
+        "section": "colors"
+      },
+      {
+        "name": "The Global Theme Rule",
+        "body": "Apply the selected ColorScheme globally and preserve original preset names.",
+        "section": "colors"
+      },
+      {
+        "name": "The Personal Background Rule",
+        "body": "Keep wallpaper intensity bounded to 0–40%; panel/bubble fill transparency is separate. Personal images are not distributed brand artwork.",
+        "section": "colors"
+      },
+      {
+        "name": "The Reading Rhythm Rule",
+        "body": "Align names/previews separately from time/unread metadata; truncate rather than shrink type.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Use semantic pairs for text, surfaces, badges, and bubbles.",
+      "Keep Be Vietnam Pro, dp/sp, and actual source hierarchy.",
+      "Keep sample/unconnected labels and capability limits visible.",
+      "Inspect the exact light/dark, IME, Snackbar, and wallpaper state.",
+      "Preserve Android ripple, keyboard, sheet, and focus behavior.",
+      "Keep preset provenance, lazy rendering, and honest measured performance."
+    ],
+    "donts": [
+      "Do not distribute personal wallpapers.",
+      "Do not add platform logos, paper textures, or glass effects.",
+      "Do not hard-code platform colors across theme changes.",
+      "Do not treat HTML or screenshots as performance/accessibility/network proof.",
+      "Do not promote planned targets or incomplete M0 behavior into completed rules."
+    ]
+  }
+}
