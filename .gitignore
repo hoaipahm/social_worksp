@@ -1,0 +1,16 @@
+.tools/
+.gradle/
+.kotlin/
+**/build/
+local.properties
+.idea/
+*.iml
+.review/
+docs/evidence/local/
+*.hprof
+*.jks
+*.keystore
+secrets.properties
+.env
+__pycache__/
+*.pyc

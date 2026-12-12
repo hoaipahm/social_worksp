@@ -1,0 +1,1155 @@
+{
+  "sources": {
+    "Cyberpunk": {
+      "repository": "prometheux-ar/cyberpunk",
+      "commit": "632f187e343fafc499d89f5ddaa6895ebc10ab94",
+      "license": "GPL-3.0"
+    },
+    "Bearded": {
+      "repository": "BeardedBear/bearded-theme",
+      "commit": "d7fe40e1977589849ab81cba0d4301c9f4396493",
+      "license": "GPL-3.0"
+    }
+  },
+  "themes": [
+    {
+      "id": "cyberpunk-cyberpunk",
+      "name": "Cyberpunk",
+      "family": "Cyberpunk",
+      "dark": true,
+      "source": "themes/cyberpunk-color-theme.json",
+      "colors": [
+        "#261D45",
+        "#372963",
+        "#002212ec",
+        "#00FF9C",
+        "#00FF9C",
+        "#00ffc8",
+        "#00e676",
+        "#ff3270"
+      ]
+    },
+    {
+      "id": "cyberpunk-activate-umbra-protocol",
+      "name": "Activate UMBRA protocol",
+      "family": "Cyberpunk",
+      "dark": true,
+      "source": "themes/cyberpunk-umbra-color-theme.json",
+      "colors": [
+        "#100d23",
+        "#1e1d45",
+        "#002212ec",
+        "#00FF9C",
+        "#00FF9C",
+        "#00ff9d",
+        "#00e676",
+        "#ff3270"
+      ]
+    },
+    {
+      "id": "cyberpunk-activate-scarlet-protocol-beta",
+      "name": "Activate SCARLET protocol (beta)",
+      "family": "Cyberpunk",
+      "dark": true,
+      "source": "themes/cyberpunk-scarlet-color-theme.json",
+      "colors": [
+        "#101116",
+        "#0a0b0e",
+        "#001420",
+        "#ff0055",
+        "#ff0055",
+        "#ff0055",
+        "#ff0055",
+        "#ff3270"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-arc",
+      "name": "Bearded Theme Arc",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#1c2433",
+        "#1a212f",
+        "#212b3d",
+        "#d0d7e4",
+        "#afbbd2",
+        "#8196b5",
+        "#11161f",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-arc-eolstorm",
+      "name": "Bearded Theme Arc EolStorm",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#222A38",
+        "#202734",
+        "#283141",
+        "#d8dde7",
+        "#b9c2d3",
+        "#9DACC3",
+        "#161c25",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-arc-blueberry",
+      "name": "Bearded Theme Arc Blueberry",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#111422",
+        "#0f121e",
+        "#151a2c",
+        "#bcc1dc",
+        "#9aa2cb",
+        "#8eb0e6",
+        "#07080e",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-arc-eggplant",
+      "name": "Bearded Theme Arc Eggplant",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#181421",
+        "#16121d",
+        "#1f1a2a",
+        "#c8c1d9",
+        "#ada2c5",
+        "#9698d8",
+        "#0a080e",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-arc-reversed",
+      "name": "Bearded Theme Arc Reversed",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#121721",
+        "#141924",
+        "#1f2838",
+        "#c5cdde",
+        "#a4b1cc",
+        "#8196b5",
+        "#0b0e14",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-oceanic",
+      "name": "Bearded Theme Oceanic",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#1a2b34",
+        "#182830",
+        "#1e333e",
+        "#cddde6",
+        "#acc6d4",
+        "#97c892",
+        "#101a20",
+        "#ee5d75"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-oceanic-reversed",
+      "name": "Bearded Theme Oceanic Reversed",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#111c22",
+        "#131f25",
+        "#1e303a",
+        "#c3d6e0",
+        "#a2bfce",
+        "#97c892",
+        "#0b1115",
+        "#ee5d75"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-solarized",
+      "name": "Bearded Theme Solarized",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#132c34",
+        "#112830",
+        "#17353f",
+        "#c3e0e9",
+        "#9eccdb",
+        "#47cfc4",
+        "#0b191e",
+        "#f45645"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-solarized-light",
+      "name": "Bearded Theme Solarized Light",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#fdf6e3",
+        "#f8f1df",
+        "#eee3c6",
+        "#000000",
+        "#000000",
+        "#2aa198",
+        "#ddd3b7",
+        "#f45645"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-solarized-reversed",
+      "name": "Bearded Theme Solarized Reversed",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#0d1a20",
+        "#0f1d24",
+        "#17303a",
+        "#bad7e3",
+        "#96c2d4",
+        "#47cfc4",
+        "#070f12",
+        "#f45645"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-black-amethyst",
+      "name": "Bearded Theme Black & Amethyst",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#111418",
+        "#0f1215",
+        "#171c20",
+        "#bec6d0",
+        "#a0acbb",
+        "#a85ff1",
+        "#040506",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-black-amethyst-soft",
+      "name": "Bearded Theme Black & Amethyst Soft",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#171626",
+        "#151422",
+        "#1d1b2f",
+        "#c6c5dc",
+        "#a7a5c9",
+        "#a85ff1",
+        "#0b0b13",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-black-diamond",
+      "name": "Bearded Theme Black & Diamond",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#111418",
+        "#0f1215",
+        "#171c20",
+        "#bec6d0",
+        "#a0acbb",
+        "#11B7D4",
+        "#040506",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-black-diamond-soft",
+      "name": "Bearded Theme Black & Diamond Soft",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#161d26",
+        "#141a22",
+        "#1b242f",
+        "#c5cfdc",
+        "#a5b5c9",
+        "#11B7D4",
+        "#0b0e13",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-black-emerald",
+      "name": "Bearded Theme Black & Emerald",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#111418",
+        "#0f1215",
+        "#171c20",
+        "#bec6d0",
+        "#a0acbb",
+        "#38c7bd",
+        "#040506",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-black-emerald-soft",
+      "name": "Bearded Theme Black & Emerald Soft",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#162226",
+        "#141f22",
+        "#1b2b2f",
+        "#c5d6dc",
+        "#a5c0c9",
+        "#38c7bd",
+        "#0b1113",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-black-gold",
+      "name": "Bearded Theme Black & Gold",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#111418",
+        "#0f1215",
+        "#171c20",
+        "#bec6d0",
+        "#a0acbb",
+        "#c7910c",
+        "#040506",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-black-gold-soft",
+      "name": "Bearded Theme Black & Gold Soft",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#221f1d",
+        "#1f1c1a",
+        "#2a2524",
+        "#d5d1cf",
+        "#bdb8b4",
+        "#c7910c",
+        "#11100f",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-black-ruby",
+      "name": "Bearded Theme Black & Ruby",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#111418",
+        "#0f1215",
+        "#171c20",
+        "#bec6d0",
+        "#a0acbb",
+        "#c62f52",
+        "#040506",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-black-ruby-soft",
+      "name": "Bearded Theme Black & Ruby Soft",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#281a21",
+        "#24181e",
+        "#302028",
+        "#dccbd3",
+        "#c8acba",
+        "#c62f52",
+        "#150e12",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-stained-purple",
+      "name": "Bearded Theme Stained Purple",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#20192b",
+        "#1d1727",
+        "#271e34",
+        "#d2cadf",
+        "#b7aacc",
+        "#a948ef",
+        "#120e18",
+        "#C13838"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-stained-blue",
+      "name": "Bearded Theme Stained Blue",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#121726",
+        "#101522",
+        "#161c2f",
+        "#bec6df",
+        "#9ba8cf",
+        "#3A7FFF",
+        "#080a11",
+        "#C13838"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-vivid-purple",
+      "name": "Bearded Theme Vivid Purple",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#171131",
+        "#15102d",
+        "#1c143c",
+        "#c7bfe8",
+        "#a699db",
+        "#A680FF",
+        "#0c091a",
+        "#D62C2C"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-vivid-black",
+      "name": "Bearded Theme Vivid Black",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#141417",
+        "#121214",
+        "#1b1b1f",
+        "#c5c5cb",
+        "#aaaab3",
+        "#AAAAAA",
+        "#060607",
+        "#D62C2C"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-vivid-light",
+      "name": "Bearded Theme Vivid Light",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#f4f4f4",
+        "#efefef",
+        "#dedede",
+        "#181818",
+        "#000000",
+        "#7e7e7e",
+        "#cecece",
+        "#D62C2C"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-monokai-terra",
+      "name": "Bearded Theme Monokai Terra",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#262329",
+        "#232026",
+        "#2d2a31",
+        "#d9d6db",
+        "#bfbbc3",
+        "#b0a2a6",
+        "#171518",
+        "#fc6a67"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-monokai-metallian",
+      "name": "Bearded Theme Monokai Metallian",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#1e212b",
+        "#1b1e27",
+        "#232833",
+        "#d0d3de",
+        "#b2b8c9",
+        "#98a2b5",
+        "#111319",
+        "#fc6a67"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-monokai-stone",
+      "name": "Bearded Theme Monokai Stone",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#2A2D33",
+        "#272a30",
+        "#31343b",
+        "#dee0e4",
+        "#c3c6cc",
+        "#9AA2A6",
+        "#1c1e22",
+        "#fc6a67"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-monokai-black",
+      "name": "Bearded Theme Monokai Black",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#141414",
+        "#111111",
+        "#1b1b1b",
+        "#c7c7c7",
+        "#adadad",
+        "#8f8f8f",
+        "#050505",
+        "#fc6a67"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-monokai-reversed",
+      "name": "Bearded Theme Monokai Reversed",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#12141a",
+        "#15171d",
+        "#212430",
+        "#c6cad7",
+        "#a9aec1",
+        "#98a2b5",
+        "#0a0b0f",
+        "#fc6a67"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-earth",
+      "name": "Bearded Theme Earth",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#221b1b",
+        "#1f1819",
+        "#2a2121",
+        "#caa5a5",
+        "#ba9b9b",
+        "#d35386",
+        "#110d0d",
+        "#C13838"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-coffee",
+      "name": "Bearded Theme Coffee",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#292423",
+        "#262120",
+        "#312b2a",
+        "#ceb5b0",
+        "#beaba7",
+        "#F09177",
+        "#181615",
+        "#f24343"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-coffee-reversed",
+      "name": "Bearded Theme Coffee Reversed",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#1a1716",
+        "#1d1919",
+        "#2e2827",
+        "#c8aca5",
+        "#b7a29d",
+        "#F09177",
+        "#0f0d0d",
+        "#f24343"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-coffee-cream",
+      "name": "Bearded Theme Coffee Cream",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#EAE4E1",
+        "#e6dfdc",
+        "#d8cdc8",
+        "#36221d",
+        "#000000",
+        "#D3694C",
+        "#cbbbb4",
+        "#FF3A3A"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-void",
+      "name": "Bearded Theme Void",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#171322",
+        "#15111e",
+        "#1d182b",
+        "#c7bfdb",
+        "#aa9fc8",
+        "#7A63ED",
+        "#0a080e",
+        "#C13838"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-altica",
+      "name": "Bearded Theme Altica",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#0f1c21",
+        "#0f1a1f",
+        "#17252d",
+        "#c2ced1",
+        "#9FADB1",
+        "#0187a6",
+        "#0a1217",
+        "#C13838"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-feat-will",
+      "name": "Bearded Theme feat. Will",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#14111f",
+        "#100e1a",
+        "#181325",
+        "#bdb6d3",
+        "#bfb9da",
+        "#b498f5",
+        "#000000",
+        "#f7775a"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-feat-gold-d-raynh",
+      "name": "Bearded Theme feat. Gold D Raynh",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#0f1628",
+        "#0e1424",
+        "#131c33",
+        "#b8c4e4",
+        "#93a6d6",
+        "#e39000",
+        "#070a12",
+        "#f7775a"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-feat-mintshake-d-raynh",
+      "name": "Bearded Theme feat. Mintshake D Raynh",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#f5f5f5",
+        "#f0f0f0",
+        "#dfdfdf",
+        "#0f212d",
+        "#000000",
+        "#2397e5",
+        "#cfcfcf",
+        "#f7775a"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-feat-melle-julie",
+      "name": "Bearded Theme feat. Melle Julie",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#1c1f24",
+        "#191c21",
+        "#22272c",
+        "#cdd1d8",
+        "#b1b7c1",
+        "#63edef",
+        "#0f1013",
+        "#e55454"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-feat-melle-julie-light",
+      "name": "Bearded Theme feat. Melle Julie Light",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#edeeee",
+        "#e8e9e9",
+        "#d7d8d8",
+        "#000000",
+        "#000000",
+        "#218d8f",
+        "#c6c9c9",
+        "#d24545"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-feat-webdevcody",
+      "name": "Bearded Theme feat. WebDevCody",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#00171a",
+        "#001315",
+        "#002329",
+        "#81f0fe",
+        "#4eeafe",
+        "#e95d74",
+        "#000000",
+        "#e61e3f"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-anthracite",
+      "name": "Bearded Theme Anthracite",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#181a1f",
+        "#16181c",
+        "#1e2127",
+        "#c8ccd4",
+        "#acb1bd",
+        "#a2abb6",
+        "#0b0c0e",
+        "#C13838"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-light",
+      "name": "Bearded Theme Light",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#f3f4f5",
+        "#eeeff1",
+        "#dbdee2",
+        "#091316",
+        "#000000",
+        "#22a5c9",
+        "#c9ced2",
+        "#ac2121"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-surprising-eggplant",
+      "name": "Bearded Theme Surprising Eggplant",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#1d1426",
+        "#1a1222",
+        "#231930",
+        "#d0c1de",
+        "#b6a0cc",
+        "#d24e4e",
+        "#0e0912",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-surprising-blueberry",
+      "name": "Bearded Theme Surprising Blueberry",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#101a29",
+        "#0f1825",
+        "#142133",
+        "#bacbe4",
+        "#96afd5",
+        "#c93e71",
+        "#070c13",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-surprising-watermelon",
+      "name": "Bearded Theme Surprising Watermelon",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#142326",
+        "#121f22",
+        "#192b30",
+        "#c1d9de",
+        "#a0c5cc",
+        "#da6c62",
+        "#091112",
+        "#E35535"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-hc-ebony",
+      "name": "Bearded Theme HC Ebony",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#181820",
+        "#16161d",
+        "#1e1e29",
+        "#c8c8d5",
+        "#ababbf",
+        "#dbdeea",
+        "#0b0b0f",
+        "#fd604f"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-hc-midnight-void",
+      "name": "Bearded Theme HC Midnight Void",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#151f27",
+        "#131c23",
+        "#1a2631",
+        "#c3d2de",
+        "#a2b9cc",
+        "#dbefff",
+        "#0a0f13",
+        "#fd604f"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-hc-flurry",
+      "name": "Bearded Theme HC Flurry",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#f5f8fc",
+        "#f0f2f5",
+        "#dcdfe3",
+        "#272d34",
+        "#3f4750",
+        "#444c54",
+        "#c2c8ce",
+        "#ee5f50"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-hc-wonderland-wood",
+      "name": "Bearded Theme HC Wonderland Wood",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#1F1D36",
+        "#1d1b32",
+        "#252240",
+        "#d3d2e6",
+        "#b4b1d4",
+        "#fbe7c3",
+        "#141222",
+        "#ff7e70"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-hc-brewing-storm",
+      "name": "Bearded Theme HC Brewing Storm",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#0c2a42",
+        "#0b273d",
+        "#0e324f",
+        "#c0dcf3",
+        "#95c5eb",
+        "#9dffd9",
+        "#071a28",
+        "#ff5e4c"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-hc-minuit",
+      "name": "Bearded Theme HC Minuit",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#1C1827",
+        "#191623",
+        "#221e30",
+        "#cdc8dc",
+        "#b1a8c9",
+        "#ecc48c",
+        "#0e0c14",
+        "#fb7a6c"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-hc-chocolate-espresso",
+      "name": "Bearded Theme HC Chocolate Espresso",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#2e2424",
+        "#2b2121",
+        "#362a2a",
+        "#d3b1b1",
+        "#c3a7a7",
+        "#f69c95",
+        "#1d1717",
+        "#fb7a6c"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-milkshake-raspberry",
+      "name": "Bearded Theme Milkshake Raspberry",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#f1e8eb",
+        "#eee2e6",
+        "#e0cdd3",
+        "#15070b",
+        "#000000",
+        "#d1174f",
+        "#d4b8c2",
+        "#d12525"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-milkshake-blueberry",
+      "name": "Bearded Theme Milkshake Blueberry",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#dad9eb",
+        "#d4d3e8",
+        "#bfbcdc",
+        "#07060c",
+        "#000000",
+        "#422eb0",
+        "#a9a7d1",
+        "#d12525"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-milkshake-mango",
+      "name": "Bearded Theme Milkshake Mango",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#f3eae3",
+        "#f1e5dd",
+        "#e6d4c5",
+        "#100a08",
+        "#000000",
+        "#bd4f27",
+        "#dcc2ad",
+        "#d12525"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-milkshake-mint",
+      "name": "Bearded Theme Milkshake Mint",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#edf3ee",
+        "#e7efe9",
+        "#d3e2d6",
+        "#000000",
+        "#000000",
+        "#2a9b7d",
+        "#bfd4c3",
+        "#d12525"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-milkshake-vanilla-banana",
+      "name": "Bearded Theme Milkshake Vanilla Banana",
+      "family": "Bearded",
+      "dark": false,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#ece7da",
+        "#e9e3d4",
+        "#ddd4bd",
+        "#000000",
+        "#000000",
+        "#937416",
+        "#d2c6a7",
+        "#d12525"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-themanopia-experimental",
+      "name": "Bearded Theme Themanopia (Experimental)",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#1b1e28",
+        "#181b24",
+        "#202530",
+        "#ccd0dc",
+        "#aeb4c7",
+        "#9887eb",
+        "#0f1016",
+        "#FF5B82"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-aquarelle-cymbidium",
+      "name": "Bearded Theme Aquarelle Cymbidium",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#2c252a",
+        "#292227",
+        "#342c31",
+        "#ded8dc",
+        "#c6bdc4",
+        "#da6e6c",
+        "#1b171a",
+        "#e87a70"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-aquarelle-hydrangea",
+      "name": "Bearded Theme Aquarelle Hydrangea",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#22273c",
+        "#202438",
+        "#272c45",
+        "#dadde9",
+        "#b9bfd7",
+        "#6394f1",
+        "#171a28",
+        "#e87a70"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-aquarelle-lilac",
+      "name": "Bearded Theme Aquarelle Lilac",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#252433",
+        "#22212f",
+        "#2b2a3b",
+        "#d9d9e3",
+        "#bcbbce",
+        "#9587ff",
+        "#181721",
+        "#e87a70"
+      ]
+    },
+    {
+      "id": "bearded-bearded-theme-oled-experimental",
+      "name": "Bearded Theme OLED (Experimental)",
+      "family": "Bearded",
+      "dark": true,
+      "source": "dist/zed/themes/bearded-theme.json",
+      "colors": [
+        "#000000",
+        "#000000",
+        "#0d0d0d",
+        "#b3b3b3",
+        "#999999",
+        "#688eff",
+        "#262626",
+        "#E87474"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "tdlib_repository": "https://github.com/tdlib/td.git",
+  "tdlib_commit": "ba53e6aefe05047ca11c476bfad519c5d580e7d5",
+  "openssl_version": "3.5.10",
+  "openssl_sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03",
+  "ndk_version": "23.2.8568313",
+  "minimum_api": 26,
+  "abis": ["arm64-v8a"],
+  "interface": "JSONJava",
+  "scope": "M0 experiment on the connected Redmi; not a universal production artifact"
+}

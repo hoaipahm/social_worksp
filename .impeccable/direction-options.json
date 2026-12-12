@@ -1,0 +1,226 @@
+{
+  "title": "A distinct identity for Hop Nhat",
+  "question": "Prioritize fast conversation reading and replies. Select a direction for the inbox, chat, and settings.",
+  "options": [
+    {
+      "id": "rhythm",
+      "kind": "assigned",
+      "label": "Conversation Rhythm",
+      "lineage": "Album liner-note typography translated into Android conversations",
+      "thesis": "Warm, legible rows led by people and unread content",
+      "palette": [
+        "#F5F1E8",
+        "#FFFDF8",
+        "#202B2C",
+        "#B84630"
+      ],
+      "materials": [
+        "Warm flat surfaces"
+      ],
+      "viewport": "Readable names, aligned times, soft square avatars, four Android destinations",
+      "risk": "Maintain contrast over personal wallpapers",
+      "raised": [
+        {
+          "from": "Media surfaces",
+          "raise": "Prioritize real conversation content over decoration."
+        },
+        {
+          "from": "Orientation maps",
+          "raise": "Keep channel identification consistent."
+        },
+        {
+          "from": "Wayfinding",
+          "raise": "Keep one contextual primary action."
+        },
+        {
+          "from": "Product grids",
+          "raise": "Use one spacing and alignment system."
+        },
+        {
+          "from": "Signal rails",
+          "raise": "Express state with text and shape, not color alone."
+        }
+      ],
+      "html": ".impeccable/mocks/decision/rhythm.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/rhythm.png"
+    },
+    {
+      "id": "editorial",
+      "kind": "pick",
+      "label": "Compact Editorial",
+      "lineage": "Modern Vietnamese publication grids",
+      "thesis": "Flat crisp inbox organized through type and whitespace",
+      "palette": [
+        "#FAF9F6",
+        "#FFFFFF",
+        "#192C34",
+        "#B84630"
+      ],
+      "materials": [
+        "Light surfaces and fine rules"
+      ],
+      "viewport": "Large header, flat tabs, continuous lists, ink navigation",
+      "risk": "Avoid another generic minimal interface",
+      "html": ".impeccable/mocks/decision/editorial.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/editorial.png"
+    },
+    {
+      "id": "ink",
+      "kind": "challenger",
+      "catalogId": "rw-centre-rail-reference-setting",
+      "verdict": "competitive",
+      "label": "Ink and Margins",
+      "lineage": "Wide-margin print layout adapted for chat",
+      "thesis": "Clean text rows with restrained unread markers",
+      "palette": [
+        "#EEE7D8",
+        "#FEFBF3",
+        "#252723",
+        "#A33E2C"
+      ],
+      "materials": [
+        "Ivory surfaces"
+      ],
+      "viewport": "Fixed time column and compact platform headings",
+      "case": "Compare reading clarity, density, and conversation identity with the selected direction.",
+      "risk": "Wide margins reduce visible conversation density",
+      "html": ".impeccable/mocks/decision/ink.html",
+      "htmlFrame": "390x844",
+      "comp": ".impeccable/mocks/decision/ink.png"
+    },
+    {
+      "id": "media",
+      "kind": "challenger",
+      "catalogId": "pop-culture-shelf-vertical-video-feed-surface",
+      "verdict": "declined",
+      "label": "Full-screen Media",
+      "thesis": "Prioritize one large content surface",
+      "palette": [
+        "#151515",
+        "#FFFFFF"
+      ],
+      "materials": [
+        "Large media"
+      ],
+      "viewport": "Native chat navigation around central content",
+      "risk": "Poor fit for rapidly scanning many conversations",
+      "case": "Compare reading clarity, density, and conversation identity with the selected direction.",
+      "kept": "Content leads",
+      "lineage": "Media-led composition"
+    },
+    {
+      "id": "map",
+      "kind": "challenger",
+      "catalogId": "notation-diagram-systems-orienteering-map",
+      "verdict": "declined",
+      "label": "Map Notation",
+      "thesis": "Give every channel a consistent identifier",
+      "palette": [
+        "#FFFFFF",
+        "#736099",
+        "#3E6C58"
+      ],
+      "materials": [
+        "Orientation marks"
+      ],
+      "viewport": "Channel groups with native navigation",
+      "risk": "Too many symbols slow reading",
+      "case": "Compare reading clarity, density, and conversation identity with the selected direction.",
+      "kept": "Consistent channel recognition",
+      "lineage": "Orienteering symbols"
+    },
+    {
+      "id": "sign",
+      "kind": "challenger",
+      "catalogId": "wayfinding-cartography-signage-terminal-yellow-wayfinding",
+      "verdict": "declined",
+      "label": "Wayfinding",
+      "thesis": "Strong directional hierarchy",
+      "palette": [
+        "#EBD138",
+        "#202422",
+        "#FFFFFF"
+      ],
+      "materials": [
+        "Directional color bands"
+      ],
+      "viewport": "Strong header signal above the inbox",
+      "risk": "Yellow may imply warnings during long daily reading",
+      "case": "Compare reading clarity, density, and conversation identity with the selected direction.",
+      "kept": "One clear contextual primary action",
+      "lineage": "Exhibition signage"
+    },
+    {
+      "id": "mono",
+      "kind": "challenger",
+      "catalogId": "digital-design-canon-monochrome-product-marketing",
+      "verdict": "declined",
+      "label": "Monochrome Product",
+      "thesis": "A disciplined neutral layout",
+      "palette": [
+        "#FAFAFA",
+        "#191919",
+        "#B84630"
+      ],
+      "materials": [
+        "Flat grid"
+      ],
+      "viewport": "Even conversation rows and familiar tabs",
+      "risk": "May repeat the rejected generic appearance",
+      "case": "Compare reading clarity, density, and conversation identity with the selected direction.",
+      "kept": "Spacing and alignment discipline",
+      "lineage": "Restrained product grids"
+    },
+    {
+      "id": "signal",
+      "kind": "challenger",
+      "catalogId": "operate-c-emission-line-rail",
+      "verdict": "declined",
+      "label": "Signal Lines",
+      "thesis": "Express status through text and fine lines",
+      "palette": [
+        "#242729",
+        "#E9E1D2",
+        "#B9A56B"
+      ],
+      "materials": [
+        "Charcoal and fine signals"
+      ],
+      "viewport": "Dark conversation lists",
+      "risk": "May resemble a technical dashboard rather than chat",
+      "case": "Compare reading clarity, density, and conversation identity with the selected direction.",
+      "kept": "States do not rely only on color",
+      "lineage": "Technical status rails"
+    }
+  ],
+  "reroll": {
+    "registers": [
+      "safer",
+      "bolder"
+    ]
+  },
+  "buildPath": {
+    "value": "code",
+    "toggle": true
+  },
+  "canon": true,
+  "canonCard": {
+    "kind": "canon",
+    "label": "Familiar Android Chat",
+    "thesis": "A polished conventional layout",
+    "palette": [
+      "#FFFFFF",
+      "#202832",
+      "#1A78AB"
+    ],
+    "materials": [
+      "White surfaces"
+    ],
+    "viewport": "Header, rounded groups, bottom navigation",
+    "risk": "Too close to the rejected generic direction",
+    "comp": ".impeccable/mocks/decision/canon.png"
+  },
+  "steer": true
+}
